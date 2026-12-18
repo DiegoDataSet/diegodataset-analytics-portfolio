@@ -1,0 +1,16 @@
+id_venta,fecha,cliente,producto,monto
+1001,02/11/2026,"  juan perez  ",Teclado Mecanico,"$45.000,00"
+1002,02/11/2026,MARIA GOMEZ,Mouse Inalambrico,"$18.500,50"
+1001,02/11/2026,"  juan perez  ",Teclado Mecanico,"$45.000,00"
+1003,03/11/2026,carlos ruiz ,Monitor 24 Pulgadas,"$210.000,00"
+1004,03/11/2026,  ANA LOPEZ,Auriculares USB,
+1005,04/11/2026,lucia fernandez,Webcam HD,"$32.400,00"
+1006,04/11/2026,"  PEDRO SANCHEZ ",Disco SSD 480GB,"$54.900,00"
+1005,04/11/2026,lucia fernandez,Webcam HD,"$32.400,00"
+1007,05/11/2026,sofia martinez,Soporte Notebook,"$12.000,00"
+1008,05/11/2026,DIEGO TORRES,Memoria RAM 16GB,
+1009,06/11/2026,"  laura diaz",Hub USB-C,"$24.750,50"
+1010,06/11/2026,MARTIN SILVA ,Cable HDMI 2m,"$6.500,00"
+1011,07/11/2026,valeria rojas,Microfono Condensador,"$68.000,00"
+1012,07/11/2026,  GABRIEL SOSA  ,Pad Mouse XL,"$9.200,00"
+1013,08/11/2026,camila castro,Cargador Universal,"$29.800,00"

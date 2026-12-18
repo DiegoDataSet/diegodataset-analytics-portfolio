@@ -1,0 +1,21 @@
+id_orden,fecha,proveedor,dias_entrega
+OC-01,2026-12-01,Proveedor Norte,5
+OC-02,2026-12-01,Proveedor Sur,1
+OC-03,2026-12-02,Proveedor Norte,5
+OC-04,2026-12-02,Proveedor Sur,9
+OC-05,2026-12-03,Proveedor Norte,4
+OC-06,2026-12-03,Proveedor Sur,2
+OC-07,2026-12-04,Proveedor Norte,6
+OC-08,2026-12-04,Proveedor Sur,8
+OC-09,2026-12-05,Proveedor Norte,5
+OC-10,2026-12-05,Proveedor Sur,1
+OC-11,2026-12-06,Proveedor Norte,5
+OC-12,2026-12-06,Proveedor Sur,11
+OC-13,2026-12-07,Proveedor Norte,4
+OC-14,2026-12-07,Proveedor Sur,2
+OC-15,2026-12-08,Proveedor Norte,6
+OC-16,2026-12-08,Proveedor Sur,7
+OC-17,2026-12-09,Proveedor Norte,5
+OC-18,2026-12-09,Proveedor Sur,1
+OC-19,2026-12-10,Proveedor Norte,5
+OC-20,2026-12-10,Proveedor Sur,8

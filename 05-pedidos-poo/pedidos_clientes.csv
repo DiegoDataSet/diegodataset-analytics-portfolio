@@ -1,0 +1,6 @@
+id_pedido,cliente,subtotal,es_recurrente
+P-101,Comercio Norte,120000,True
+P-102,Estudio Sur,45000,False
+P-103,Taller Oeste,180000,False
+P-104,Tienda Centro,250000,True
+P-105,Almacen Este,60000,True

@@ -1,0 +1,17 @@
+id_cli,cliente,dias_sin_comprar,compras_trim,reclamos,abandono
+C-01,Kiosco Norte,10,6,0,0
+C-02,Almacen Sur,85,1,3,1
+C-03,Tienda Centro,14,5,0,0
+C-04,Bazar Oeste,72,1,2,1
+C-05,Local Ruta,8,7,0,0
+C-06,Comercio Este,90,0,4,1
+C-07,Punto Sol,18,4,1,0
+C-08,Mayorista Azul,68,1,2,1
+C-09,Mini Market,12,6,0,0
+C-10,Distribuidora Paz,80,1,3,1
+C-11,Estudio Verde,6,8,0,0
+C-12,Taller Rojo,95,0,3,1
+C-13,Casa Central,15,5,0,0
+C-14,Deposito Sur,75,1,2,1
+C-15,Mercado Libre Pro,9,7,0,0
+C-16,Ferreteria Norte,88,0,4,1

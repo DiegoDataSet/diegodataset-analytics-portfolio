@@ -1,0 +1,13 @@
+id_venta,fecha,cliente,ticket
+V-01,2026-12-01,Cliente A,18000
+V-02,2026-12-01,Cliente B,21000
+V-03,2026-12-02,Cliente C,19500
+V-04,2026-12-02,Cliente D,22000
+V-05,2026-12-03,Cliente E,20000
+V-06,2026-12-03,Cliente F,17500
+V-07,2026-12-04,Empresa Mayorista X,240000
+V-08,2026-12-04,Cliente G,23000
+V-09,2026-12-05,Cliente H,19000
+V-10,2026-12-05,Cliente I,20500
+V-11,2026-12-06,Corporativo Y,295000
+V-12,2026-12-06,Cliente J,21500

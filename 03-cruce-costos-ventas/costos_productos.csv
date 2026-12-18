@@ -1,0 +1,6 @@
+sku,producto,costo_unitario,comision_pct,envio_fijo
+P01,Auriculares Bluetooth Pro,18500,0.16,4500
+P02,Teclado Mecanico RGB,32000,0.16,4500
+P03,Mouse Gamer Inalambrico,11000,0.13,0
+P04,Soporte Aluminio Notebook,9500,0.16,3800
+P05,Webcam Full HD 1080p,21000,0.13,4500

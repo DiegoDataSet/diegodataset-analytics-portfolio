@@ -1,0 +1,16 @@
+id_mov,concepto,monto,hora
+M-01,Proveedor Alfa,45000,10
+M-02,Proveedor Beta,52000,11
+M-03,Insumos Sur,38000,14
+M-04,Logistica Norte,61000,15
+M-05,Servicios Web,42000,12
+M-06,Proveedor Alfa,49000,16
+M-07,Distribuidora Paz,55000,10
+M-08,Insumos Sur,41000,17
+M-09,Proveedor Beta,48000,11
+M-10,Logistica Norte,59000,13
+M-11,Servicios Web,44000,15
+M-12,Distribuidora Paz,53000,16
+M-13,Proveedor Alfa,47000,12
+M-14,Proveedor Fantasma,480000,3
+M-15,Carga Manual Urgente,290000,23
