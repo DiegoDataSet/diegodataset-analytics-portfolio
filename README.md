@@ -104,10 +104,13 @@ python pipeline_integrador.py
 ## 👤 Sobre mí y contacto
 
 **Diego — DiegoDataSet** · Salta, Argentina (Remoto y por proyecto)  
-Análisis de datos con Python & SQL · Desarrollo web · Marketing digital · Seguridad básica y Soporte IT (Windows, macOS y Linux).  
-Formación 2027: Universidad Nacional de Chilecito UNDEC (La Rioja) - UPATECO (Salta) Técnico Cientifico de Datos
-                
-                IBM Data Science - Professional Certificate  
-                Upateco (Salta) Logistica y transporte
-* 🌐 Web: [diegodataset.dev](https://diegodataset.dev)
-* 💼 LinkedIn: [Diego Angel Choque Diaz](https://www.linkedin.com/in/diego-angel-choque-diaz-239902395)
+Análisis de datos con Python & SQL · Desarrollo web · Marketing digital · Seguridad básica y Soporte IT (Windows, macOS y Linux).
+
+**Formación y certificaciones:**
+* **Universidad Nacional de Chilecito (UNDEC), La Rioja** — Estudios en curso (2027)
+* **UPATECO, Salta** — Técnico Científico de Datos · Logística y Transporte
+* **IBM Data Science** — Professional Certificate
+
+**Contacto:**
+* 🌐 **Web:** [diegodataset.dev](https://diegodataset.dev)
+* 💼 **LinkedIn:** [Diego Angel Choque Diaz](https://www.linkedin.com/in/diego-angel-choque-diaz-239902395)
