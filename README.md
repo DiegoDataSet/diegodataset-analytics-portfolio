@@ -106,6 +106,7 @@ python pipeline_integrador.py
 **Diego — DiegoDataSet** · Salta, Argentina (Remoto y por proyecto)  
 Análisis de datos con Python & SQL · Desarrollo web · Marketing digital · Seguridad básica y Soporte IT (Windows, macOS y Linux).  
 Formación 2027: Universidad Nacional de Chilecito UNDEC (La Rioja) - UPATECO (Salta) Técnico Cientifico de Datos
+                
                 IBM Data Science - Professional Certificate  
                 Upateco (Salta) Logistica y transporte
 * 🌐 Web: [diegodataset.dev](https://diegodataset.dev)
