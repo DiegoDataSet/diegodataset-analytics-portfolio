@@ -107,7 +107,7 @@ python pipeline_integrador.py
 Análisis de datos con Python & SQL · Desarrollo web · Marketing digital · Seguridad básica y Soporte IT (Windows, macOS y Linux).
 
 **Formación y certificaciones:**
-* **Universidad Nacional de Chilecito (UNDEC), La Rioja** — Estudios en curso (2027)
+* **Universidad Nacional de Chilecito (UNDEC), La Rioja** — Data Science
 * **UPATECO, Salta** — Técnico Científico de Datos · Logística y Transporte
 * **IBM Data Science** — Professional Certificate
 
